@@ -1,0 +1,29 @@
+{
+  "name": "url-shortner-api",
+  "version": "1.0.0",
+  "description": "This Project contains url shortener api.",
+  "license": "ISC",
+  "author": "Siddhi Potdar",
+  "type": "module",
+  "main": "server.js",
+ "scripts": {
+  "build": "tsc",
+  "start": "node ./dist/server.js",
+  "dev": "nodemon",
+  "test": "echo \"Error: no test specified\" && exit 1"
+},
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "mongoose": "^9.11.3",
+    "nanoid": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.5",
+    "nodemon": "^3.1.14",
+    "typescript": "^7.0.2"
+  }
+}
